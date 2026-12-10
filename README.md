@@ -14,7 +14,7 @@ working prebuilt kernel, DTB, DTBO, fstab and decryption blobs.
 | TWRP manifest | `minimal-manifest-twrp/platform_manifest_twrp_aosp` @ `twrp-12.1` |
 | TWRP recovery source | `TeamWin/android_bootable_recovery` @ `android-12.1` |
 | TWRP vendor config | `TeamWin/android_vendor_twrp` @ `android-12.1` |
-| Device tree | `methylphetamine/device_xiaomi_begonia-twrp` @ `twrp-12.1` or `unified` |
+| Device tree | `methylphetamine/recovery-tree` @ `twrp` |
 | Product / lunch | `twrp_begonia` / `twrp_begonia-eng` |
 | Make target | `recoveryimage` |
 | Output | `out/target/product/begonia/recovery.img` |
