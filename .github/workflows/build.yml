@@ -16,9 +16,9 @@ on:
         required: false
         default: '12.1'
       device_branch:
-        description: 'Device tree branch (net-fix has the recovery WiFi + curl/Links2 browser payload)'
+        description: 'Device tree branch (orangefox has the recovery WiFi + curl/Links2 browser payload)'
         required: false
-        default: 'net-fix'
+        default: 'orangefox'
       jobs:
         description: 'Parallel make jobs (auto-capped to 1 on runners with less than 10 GB of RAM)'
         required: false
@@ -42,8 +42,8 @@ permissions:
 env:
   FOX_SYNC_URL: 'https://gitlab.com/OrangeFox/sync.git'
   FOX_SYNC_BRANCH: ${{ github.event.inputs.fox_branch || '12.1' }}
-  DEVICE_TREE_URL: 'https://github.com/methylphetamine/device_xiaomi_begonia-orangefox.git'
-  DEVICE_TREE_BRANCH: ${{ github.event.inputs.device_branch || 'net-fix' }}
+  DEVICE_TREE_URL: 'https://github.com/methylphetamine/recovery-tree.git'
+  DEVICE_TREE_BRANCH: ${{ github.event.inputs.device_branch || 'orangefox' }}
   # Hosted ubuntu-22.04 runners can have as little as ~14 GB free before
   # cleanup.  The OrangeFox 12.1 checkout is ~34 GB, so every GB counts:
   # the workflow removes unused runner toolchains before syncing and drops
@@ -387,7 +387,7 @@ jobs:
           grep -n 'status_info_y%+8' "$STATUS" | head
           echo "Applied status bar text offset to $MATCHES elements"
 
-          # The net-fix device tree keeps the status bar at the top of the
+          # The orangefox device tree keeps the status bar at the top of the
           # panel (inside the notch area) and carries the MT6360 torch path (torch-light2, the only channel that enables).
           # Fail early if a stale branch is selected.
           DEV_MK="$SRC_DIR/device/xiaomi/begonia/fox_begonia.mk"

@@ -9,7 +9,7 @@ and every result here comes from a workflow run.
 
 | repo | branch | head | notes |
 |---|---|---|---|
-| `methylphetamine/device_xiaomi_begonia-orangefox` | `net-fix` | see `git log` | recovery WiFi + Links2 + musl curl + `foxkbd` payload |
+| `methylphetamine/recovery-tree` | `orangefox` | see `git log` | recovery WiFi + Links2 + musl curl + `foxkbd` payload |
 | `methylphetamine/orangefox-begonia-build` | `wifi-browser` | see `git log` | `build.yml` (full build) + `foxkbd.yml` (1 min check) |
 | `methylphetamine/aera-begonia-build` | `main` | see `git log` | Android 16 / AERA recovery |
 
@@ -54,7 +54,7 @@ full build's apt list is back to the known-good set that produced the green
 ## Pending
 
 1. Confirm `foxkbd.yml` is green on the new toolchain path.
-2. Dispatch the full OrangeFox build (`device_branch=net-fix`, `jobs=2`) and
+2. Dispatch the full OrangeFox build (`device_branch=orangefox`, `jobs=2`) and
    verify `foxkbd` is in the ramdisk and that the ZIP stays within the 64 MB
    recovery partition.
 3. Watch AERA `39915596506`; if the runner dies again, reduce further
