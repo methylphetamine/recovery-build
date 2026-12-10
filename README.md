@@ -16,7 +16,7 @@ working kernel, DTB, DTBO, keymaster/gatekeeper blobs and fstab, and adds the
 | SHRP recovery source | `SHRP/bootable_recovery` @ `android-12.1` |
 | SHRP vendor config | `SHRP/android_vendor_shrp` @ `v3_12` |
 | TWRP vendor config | `SHRP/android_vendor_twrp` @ `android-12.1` |
-| Device tree | `methylphetamine/device_xiaomi_begonia-shrp` @ `shrp-12.1` or `unified` |
+| Device tree | `methylphetamine/recovery-tree` @ `shrp` |
 | Product / lunch | `twrp_begonia` / `twrp_begonia-eng` |
 | Make target | `recoveryimage` |
 | Output | `out/target/product/begonia/recovery.img` |
