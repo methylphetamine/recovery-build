@@ -14,14 +14,16 @@ Everything is derived from the device tree and PBRP sources published by
 | PBRP manifest | `PitchBlackRecoveryProject/manifest_pb` @ `android-12.1` (branch tip, not pinned) |
 | Recovery source | `PitchBlackRecoveryProject/android_bootable_recovery` @ `android-12.1` |
 | PBRP vendor config | `PitchBlackRecoveryProject/vendor_pb` @ `pb-12.1` |
-| Device tree | `methylphetamine/device_xiaomi_begonia-pbrp` @ `twrp-12.1` (fork of `SaiKrishna1504/device_xiaomi_begonia-pbrp`) |
+| Device tree | `methylphetamine/recovery-tree` @ `pbrp` |
 | Product / lunch | `pb_begonia` / `pb_begonia-eng` |
 | Make target | `recoveryimage` |
 | Output | `out/target/product/begonia/recovery.img` |
 
 ## Device tree branch selection
 
-`device_xiaomi_begonia-pbrp` has three branches, and only one is PBRP:
+The tree now lives in `methylphetamine/recovery-tree` @ `pbrp`, copied from the
+`unified` branch of the old `device_xiaomi_begonia-pbrp` fork. The old fork's
+branches were:
 
 | Branch | Product file | Project |
 |---|---|---|

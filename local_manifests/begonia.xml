@@ -7,8 +7,8 @@
     <remove-project name="vendor_utils" />
 
     <project path="device/xiaomi/begonia"
-             name="device_xiaomi_begonia-pbrp"
+             name="recovery-tree"
              remote="methyl"
-             revision="unified"
+             revision="pbrp"
              clone-depth="1" />
 </manifest>
